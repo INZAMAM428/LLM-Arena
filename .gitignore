@@ -1,0 +1,9 @@
+.env
+runs/
+*.gguf
+.venv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+models/
+*.sqlite*
