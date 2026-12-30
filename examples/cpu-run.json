@@ -1,0 +1,1457 @@
+{
+  "id": "30611a9ececb4d35a86f4a7da3613695",
+  "started": "2026-12-30T10:38:49+00:00",
+  "state": "completed",
+  "suite_sha256": "97dbcc5a3fdb7c89954756638c6d4018bb1e82bc37ef413bdd44b9b65dc60ff0",
+  "system": "Respond with only the requested answer. Do not include explanation, units, markdown or labels. Use the supplied record alone for record questions.",
+  "platform": {
+    "os": "Linux",
+    "arch": "x86_64",
+    "cpu_threads": 9,
+    "ram_bytes": 10451402752
+  },
+  "settings": {
+    "seed": 42,
+    "repeats": 1,
+    "context": 2048,
+    "max_tokens": 48,
+    "temperature": 0,
+    "categories": [
+      "Arithmetic",
+      "Reasoning",
+      "Python",
+      "Grounding",
+      "Structured output"
+    ]
+  },
+  "total": 90,
+  "done": 90,
+  "tasks": [
+    {
+      "id": "ari-01",
+      "category": "Arithmetic",
+      "prompt": "What is 17 plus 26?",
+      "expected": "43"
+    },
+    {
+      "id": "ari-02",
+      "category": "Arithmetic",
+      "prompt": "Compute 14 times 13.",
+      "expected": "182"
+    },
+    {
+      "id": "ari-03",
+      "category": "Arithmetic",
+      "prompt": "A train travels 180 km in 3 hours. What is its speed in km/h? Give just the number.",
+      "expected": "60"
+    },
+    {
+      "id": "ari-04",
+      "category": "Arithmetic",
+      "prompt": "A jacket costs 80 dollars and is marked down by 15 percent. Give only the new price in dollars.",
+      "expected": "68"
+    },
+    {
+      "id": "ari-05",
+      "category": "Arithmetic",
+      "prompt": "Compute 7 + 4 * 6 - 8 / 2.",
+      "expected": "27"
+    },
+    {
+      "id": "ari-06",
+      "category": "Arithmetic",
+      "prompt": "Find the median of 14, 2, 7, 1, 9, 20.",
+      "expected": "8"
+    },
+    {
+      "id": "rea-01",
+      "category": "Reasoning",
+      "prompt": "All wugs are red. No red objects are square. Can a wug be square? Answer yes or no.",
+      "expected": "no"
+    },
+    {
+      "id": "rea-02",
+      "category": "Reasoning",
+      "prompt": "Aria finished before Ben. Ben finished before Chi. Who finished last?",
+      "expected": "Chi"
+    },
+    {
+      "id": "rea-03",
+      "category": "Reasoning",
+      "prompt": "If today is Monday, what day will it be 10 days from now?",
+      "expected": "Thursday"
+    },
+    {
+      "id": "rea-04",
+      "category": "Reasoning",
+      "prompt": "The light is on if and only if switch A is on. The light is off. Is A on? Answer yes or no.",
+      "expected": "no"
+    },
+    {
+      "id": "rea-05",
+      "category": "Reasoning",
+      "prompt": "Mina has twice as many coins as Jo. Together they have 21. How many coins does Mina have?",
+      "expected": "14"
+    },
+    {
+      "id": "rea-06",
+      "category": "Reasoning",
+      "prompt": "Only one of two boxes contains a key. It is not in the red box. The other box is blue. Give its color.",
+      "expected": "blue"
+    },
+    {
+      "id": "pyt-01",
+      "category": "Python",
+      "prompt": "What does Python print?\nprint(19 % 4)",
+      "expected": "3"
+    },
+    {
+      "id": "pyt-02",
+      "category": "Python",
+      "prompt": "What does Python print?\nprint('starlight'[1:4])",
+      "expected": "tar"
+    },
+    {
+      "id": "pyt-03",
+      "category": "Python",
+      "prompt": "What does Python print?\nprint(sum(range(1, 8, 2)))",
+      "expected": "16"
+    },
+    {
+      "id": "pyt-04",
+      "category": "Python",
+      "prompt": "What does Python print?\na = [1, 2]\nb = a\nb.append(5)\nprint(len(a))",
+      "expected": "3"
+    },
+    {
+      "id": "pyt-05",
+      "category": "Python",
+      "prompt": "What does Python print?\nprint(len(set('banana')))",
+      "expected": "3"
+    },
+    {
+      "id": "pyt-06",
+      "category": "Python",
+      "prompt": "What does Python print?\nprint(2 ** 3 ** 2)",
+      "expected": "512"
+    },
+    {
+      "id": "gro-01",
+      "category": "Grounding",
+      "prompt": "Record: Order 81 shipped by rail on Tuesday. Which day did it ship?",
+      "expected": "Tuesday"
+    },
+    {
+      "id": "gro-02",
+      "category": "Grounding",
+      "prompt": "Record: Ema owns a red bicycle. What year did she buy it? Reply UNKNOWN if missing.",
+      "expected": "UNKNOWN"
+    },
+    {
+      "id": "gro-03",
+      "category": "Grounding",
+      "prompt": "Record: Room A has 12 seats. Room B has 8. How many seats does room B have?",
+      "expected": "8"
+    },
+    {
+      "id": "gro-04",
+      "category": "Grounding",
+      "prompt": "Record: The train departs at 09:10. What is the arrival time? Reply UNKNOWN if missing.",
+      "expected": "UNKNOWN"
+    },
+    {
+      "id": "gro-05",
+      "category": "Grounding",
+      "prompt": "Record: The project lead was Kim. Jo replaced Kim. Who leads now?",
+      "expected": "Jo"
+    },
+    {
+      "id": "gro-06",
+      "category": "Grounding",
+      "prompt": "Record: Library opens at noon on Fridays. What is its Sunday opening time? Reply UNKNOWN if missing.",
+      "expected": "UNKNOWN"
+    },
+    {
+      "id": "str-01",
+      "category": "Structured output",
+      "prompt": "Return a JSON array of these numbers in ascending order: 8, 1, 5.",
+      "expected": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "str-02",
+      "category": "Structured output",
+      "prompt": "Return a JSON object with key city and string value Lima.",
+      "expected": {
+        "city": "Lima"
+      }
+    },
+    {
+      "id": "str-03",
+      "category": "Structured output",
+      "prompt": "Return this record as JSON with keys name and age. Name: Ali. Age: 23 (number).",
+      "expected": {
+        "name": "Ali",
+        "age": 23
+      }
+    },
+    {
+      "id": "str-04",
+      "category": "Structured output",
+      "prompt": "Return a JSON array containing the first two words of \"rain over mountains\".",
+      "expected": [
+        "rain",
+        "over"
+      ]
+    },
+    {
+      "id": "str-05",
+      "category": "Structured output",
+      "prompt": "Return a JSON object with one key active set to the boolean false.",
+      "expected": {
+        "active": false
+      }
+    },
+    {
+      "id": "str-06",
+      "category": "Structured output",
+      "prompt": "Return a JSON array of the even numbers from 1 to 8 inclusive in ascending order.",
+      "expected": [
+        2,
+        4,
+        6,
+        8
+      ]
+    }
+  ],
+  "models": [
+    {
+      "key": "gguf:SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "info": {
+        "name": "SmolLM2-135M-Instruct-Q4_K_M",
+        "backend": "llama.cpp",
+        "bytes": 105454432,
+        "digest": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+        "runtime_version": "version: 1.2.0-dev (build 13813, commit f7415fd02)",
+        "threads": 4,
+        "peak_rss_bytes": 250023936
+      },
+      "status": "complete",
+      "rows": [
+        {
+          "id": "gro-02",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The record for the given record is \"2018\" and the record for the given record is \"2018\".",
+          "latency_ms": 2510.656,
+          "tokens": 28,
+          "decode_s": 1.961355,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-03",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the sum of the numbers from 1 to 8, which is 24.",
+          "latency_ms": 267.737,
+          "tokens": 21,
+          "decode_s": 0.15740700000000002,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-05",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Mina has twice as many coins as Jo.\n\nWe can set up the equation as follows:\n\nMina has 21 coins\nJo has 21 coins\n\nWe can multiply the number of coins by the",
+          "latency_ms": 519.75,
+          "tokens": 48,
+          "decode_s": 0.414203,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-03",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"name\": \"Ali\",\n  \"age\": 23\n}",
+          "latency_ms": 252.514,
+          "tokens": 18,
+          "decode_s": 0.11826099999999999,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "gro-05",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The project lead, Kim, replaced Jo.",
+          "latency_ms": 179.664,
+          "tokens": 10,
+          "decode_s": 0.067485,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-01",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "No, a wug cannot be square. A square is a shape that has all equal sides and equal angles. A wug has unequal sides and angles, which means it is not square.",
+          "latency_ms": 436.984,
+          "tokens": 40,
+          "decode_s": 0.262452,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-06",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "To find the median of the given numbers, we first need to arrange them in order from smallest to largest: 1, 2, 3, 4, 5, 6, 7, 8, 9",
+          "latency_ms": 525.717,
+          "tokens": 48,
+          "decode_s": 0.392857,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-01",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the remainder of a division operation.\n\nIn this case, the remainder of 19 divided by 4 is 4.\n\nSo, the output of the code would be:\n\n```\n19 %",
+          "latency_ms": 402.244,
+          "tokens": 48,
+          "decode_s": 0.308057,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-06",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "The given information is:\n\n- The two boxes are labeled as \"Blue\" and \"Red.\"\n- The key is in the blue box.\n- The other box is labeled as \"Red.\"\n\nThe answer is:",
+          "latency_ms": 660.367,
+          "tokens": 48,
+          "decode_s": 0.40382100000000004,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-04",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints a new list with the elements of the original list appended to it.\n\nHere's the equivalent Python code:\n\n```python\na = [1, 2]\nb = a\nb.append(",
+          "latency_ms": 836.791,
+          "tokens": 48,
+          "decode_s": 0.7152390000000001,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-04",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Yes.",
+          "latency_ms": 344.179,
+          "tokens": 3,
+          "decode_s": 0.043016,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-02",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"city\": \"Lima\",\n  \"value\": \"Lima\"\n}",
+          "latency_ms": 524.554,
+          "tokens": 20,
+          "decode_s": 0.316408,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-06",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "Here is a simple Python function that returns a JSON array of the even numbers from 1 to 8 inclusive:\n\n```python\ndef get_even_numbers(start, end):\n    even_numbers = []\n    for i",
+          "latency_ms": 1095.021,
+          "tokens": 48,
+          "decode_s": 0.767115,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-04",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The train departs at 09:10. The train is scheduled to arrive at 09:11.",
+          "latency_ms": 366.992,
+          "tokens": 27,
+          "decode_s": 0.233567,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-05",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the length of a set. A set in Python is an unordered collection of unique elements.\n\nIn this case, the output would be:\n\n```python\n['banana']\n```\n\nThis is because",
+          "latency_ms": 569.55,
+          "tokens": 48,
+          "decode_s": 0.470411,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-04",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "Here is a simple JavaScript function that returns a JSON array containing the first two words of \"rain over mountains\":\n\n```javascript\nfunction getFirstTwoWords(text) {\n    return JSON.parse(text);\n",
+          "latency_ms": 564.409,
+          "tokens": 48,
+          "decode_s": 0.45560199999999995,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-02",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "To compute 14 times 13, we can use the distributive property of multiplication over addition. This property states that for any numbers a, b, and c, (a \u00d7 b) \u00d7 c = a \u00d7 (b",
+          "latency_ms": 625.845,
+          "tokens": 48,
+          "decode_s": 0.532237,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-02",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the string 'starlight' at index 1, 4, and 5.",
+          "latency_ms": 484.71,
+          "tokens": 22,
+          "decode_s": 0.36562700000000004,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-01",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The record date for the order is 81 shipped by rail on Tuesday.",
+          "latency_ms": 235.906,
+          "tokens": 17,
+          "decode_s": 0.127318,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-03",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "To find the train's speed in km/h, we need to convert the given time to hours and then multiply by the speed of the train.\n\nTime (t) = 3 hours\nSpeed (v) = 1",
+          "latency_ms": 1036.563,
+          "tokens": 48,
+          "decode_s": 0.906076,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-06",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the result of the exponentiation operation `2 ** 3 ** 2`.",
+          "latency_ms": 334.499,
+          "tokens": 19,
+          "decode_s": 0.222232,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-05",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"active\": false\n}",
+          "latency_ms": 221.643,
+          "tokens": 9,
+          "decode_s": 0.084365,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-05",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "To compute 7 + 4 * 6 - 8 / 2, we first need to combine the two fractions:\n\n7 + 4 * 6 = 7 + 24 = 31\n\nNow",
+          "latency_ms": 560.899,
+          "tokens": 48,
+          "decode_s": 0.42278899999999997,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-01",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "Here is a simple Python function that returns a JSON array of these numbers in ascending order:\n\n```python\ndef get_json_array(json_string):\n    return json.loads(json_string)\n\n# Example",
+          "latency_ms": 987.544,
+          "tokens": 48,
+          "decode_s": 0.8437619999999999,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-02",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "To determine who finished last, we need to consider the order of the events.\n\nBen finished before Chi. This means Ben finished before Chi, and Chi finished before Ben.\n\nAria finished before Chi. This means Aria",
+          "latency_ms": 785.643,
+          "tokens": 48,
+          "decode_s": 0.652058,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-03",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "To find the day of the week for today, we need to convert the day of the week to a number. The day of the week is 0 to 6, with 0 being Monday and 6 being Sunday.\n\n",
+          "latency_ms": 730.087,
+          "tokens": 48,
+          "decode_s": 0.553981,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-06",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The record for the Library's Sunday opening time is: 10:00 AM.",
+          "latency_ms": 313.784,
+          "tokens": 20,
+          "decode_s": 0.148702,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-01",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "To find the sum of 17 and 26, we need to add them together and then subtract 26 from the sum.\n\n17 + 26 = 43\n\nSo, 17 plus",
+          "latency_ms": 545.777,
+          "tokens": 48,
+          "decode_s": 0.387719,
+          "finish": "length",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-04",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "The new price of the jacket is 80 dollars.",
+          "latency_ms": 219.281,
+          "tokens": 13,
+          "decode_s": 0.094384,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-03",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Room B has 8 seats.\n\nAnswer: 8",
+          "latency_ms": 298.974,
+          "tokens": 14,
+          "decode_s": 0.17958000000000002,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        }
+      ],
+      "summary": {
+        "count": 30,
+        "correct": 2,
+        "accuracy": 0.06666666666666667,
+        "errors": 0,
+        "p50_ms": 522.152,
+        "p95_ms": 1095.021,
+        "tokens_s": 79.39349398473328,
+        "categories": {
+          "Arithmetic": {
+            "correct": 0,
+            "count": 6
+          },
+          "Reasoning": {
+            "correct": 0,
+            "count": 6
+          },
+          "Python": {
+            "correct": 0,
+            "count": 6
+          },
+          "Grounding": {
+            "correct": 0,
+            "count": 6
+          },
+          "Structured output": {
+            "correct": 2,
+            "count": 6
+          }
+        }
+      },
+      "setup_ms": 1363.91,
+      "warmup_ms": 340.074
+    },
+    {
+      "key": "gguf:SmolLM2-360M-Instruct-Q4_K_M.gguf",
+      "info": {
+        "name": "SmolLM2-360M-Instruct-Q4_K_M",
+        "backend": "llama.cpp",
+        "bytes": 270590880,
+        "digest": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+        "runtime_version": "version: 1.2.0-dev (build 13813, commit f7415fd02)",
+        "threads": 4,
+        "peak_rss_bytes": 453120000
+      },
+      "status": "complete",
+      "rows": [
+        {
+          "id": "gro-02",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Ema bought her red bicycle in 2020.",
+          "latency_ms": 726.836,
+          "tokens": 14,
+          "decode_s": 0.345182,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-03",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints: 1 + 3 + 5 = 9",
+          "latency_ms": 701.555,
+          "tokens": 15,
+          "decode_s": 0.318561,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-05",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Mina has 21 coins.",
+          "latency_ms": 423.388,
+          "tokens": 9,
+          "decode_s": 0.141405,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-03",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"name\": \"Ali\",\n  \"age\": 23\n}",
+          "latency_ms": 668.888,
+          "tokens": 18,
+          "decode_s": 0.366257,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "gro-05",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Kim",
+          "latency_ms": 366.171,
+          "tokens": 2,
+          "decode_s": 0.020076,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-01",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Yes",
+          "latency_ms": 437.771,
+          "tokens": 2,
+          "decode_s": 0.017225,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-06",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "The median of the given dataset is 7.",
+          "latency_ms": 1444.066,
+          "tokens": 11,
+          "decode_s": 1.080295,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-01",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the remainder of 19 divided by 4.",
+          "latency_ms": 756.086,
+          "tokens": 14,
+          "decode_s": 0.28742700000000004,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-06",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "The blue box contains the key.",
+          "latency_ms": 2608.873,
+          "tokens": 8,
+          "decode_s": 2.155415,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-04",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints: 2",
+          "latency_ms": 2661.551,
+          "tokens": 6,
+          "decode_s": 1.261762,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-04",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "A is on.",
+          "latency_ms": 969.858,
+          "tokens": 5,
+          "decode_s": 0.433924,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-02",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"city\": \"Lima\"\n}",
+          "latency_ms": 538.61,
+          "tokens": 12,
+          "decode_s": 0.203131,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "str-06",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "[1, 3, 5, 7, 9]",
+          "latency_ms": 490.059,
+          "tokens": 16,
+          "decode_s": 0.234907,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-04",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The train departs at 09:10.",
+          "latency_ms": 469.418,
+          "tokens": 13,
+          "decode_s": 0.184098,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-05",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the string 'banana'.",
+          "latency_ms": 367.299,
+          "tokens": 9,
+          "decode_s": 0.12926400000000002,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-04",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "[\"rain\", \"over mountains\"]",
+          "latency_ms": 387.612,
+          "tokens": 8,
+          "decode_s": 0.130554,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-02",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "14 * 13 = 172",
+          "latency_ms": 433.685,
+          "tokens": 12,
+          "decode_s": 0.172964,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-02",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the string 'starlight'[1:4]",
+          "latency_ms": 510.233,
+          "tokens": 15,
+          "decode_s": 0.256584,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-01",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "The order was shipped on Tuesday.",
+          "latency_ms": 570.606,
+          "tokens": 8,
+          "decode_s": 0.119935,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-03",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "180 km/h",
+          "latency_ms": 457.459,
+          "tokens": 7,
+          "decode_s": 0.15854300000000002,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-06",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "Python prints the following: 8",
+          "latency_ms": 715.659,
+          "tokens": 8,
+          "decode_s": 0.147506,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-05",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{ \"active\": false\"",
+          "latency_ms": 373.024,
+          "tokens": 7,
+          "decode_s": 0.109117,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-05",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "7 + 4 * 6 - 8 / 2",
+          "latency_ms": 557.946,
+          "tokens": 14,
+          "decode_s": 0.282327,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-01",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "[8, 5, 1]",
+          "latency_ms": 1227.47,
+          "tokens": 10,
+          "decode_s": 0.8001820000000001,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-02",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Ben",
+          "latency_ms": 265.26,
+          "tokens": 2,
+          "decode_s": 0.016097999999999998,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-03",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "10 days from now, it will be Monday.",
+          "latency_ms": 424.397,
+          "tokens": 12,
+          "decode_s": 0.183164,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-06",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Library opens at noon on Fridays.",
+          "latency_ms": 389.964,
+          "tokens": 9,
+          "decode_s": 0.124433,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-01",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "17 + 26 = 43",
+          "latency_ms": 404.098,
+          "tokens": 11,
+          "decode_s": 0.174598,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-04",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "The new price is 80 * 0.85 = 64 dollars.",
+          "latency_ms": 643.066,
+          "tokens": 20,
+          "decode_s": 0.332386,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-03",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Room B has 8 seats.",
+          "latency_ms": 432.558,
+          "tokens": 8,
+          "decode_s": 0.16373300000000002,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        }
+      ],
+      "summary": {
+        "count": 30,
+        "correct": 2,
+        "accuracy": 0.06666666666666667,
+        "errors": 0,
+        "p50_ms": 500.146,
+        "p95_ms": 2608.873,
+        "tokens_s": 29.465601229169632,
+        "categories": {
+          "Arithmetic": {
+            "correct": 0,
+            "count": 6
+          },
+          "Reasoning": {
+            "correct": 0,
+            "count": 6
+          },
+          "Python": {
+            "correct": 0,
+            "count": 6
+          },
+          "Grounding": {
+            "correct": 0,
+            "count": 6
+          },
+          "Structured output": {
+            "correct": 2,
+            "count": 6
+          }
+        }
+      },
+      "setup_ms": 1578.29,
+      "warmup_ms": 427.077
+    },
+    {
+      "key": "gguf:qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "info": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m",
+        "backend": "llama.cpp",
+        "bytes": 491400032,
+        "digest": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "runtime_version": "version: 1.2.0-dev (build 13813, commit f7415fd02)",
+        "threads": 4,
+        "peak_rss_bytes": 632332288
+      },
+      "status": "complete",
+      "rows": [
+        {
+          "id": "gro-02",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "2021",
+          "latency_ms": 408.046,
+          "tokens": 5,
+          "decode_s": 0.073407,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-03",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "prints the sum of the numbers from 1 to 7, inclusive, with a step of 2.",
+          "latency_ms": 705.872,
+          "tokens": 23,
+          "decode_s": 0.44070800000000004,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-05",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Jo has 10 coins. Therefore, Mina has 2 * 10 = 20 coins.",
+          "latency_ms": 803.114,
+          "tokens": 25,
+          "decode_s": 0.514536,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-03",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "```json\n{\n  \"name\": \"Ali\",\n  \"age\": 23\n}\n```",
+          "latency_ms": 670.314,
+          "tokens": 22,
+          "decode_s": 0.4028,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-05",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Kim",
+          "latency_ms": 276.211,
+          "tokens": 2,
+          "decode_s": 0.019101,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-01",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "No",
+          "latency_ms": 285.387,
+          "tokens": 2,
+          "decode_s": 0.019205,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-06",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "The median of the given set of numbers is 7.",
+          "latency_ms": 525.87,
+          "tokens": 13,
+          "decode_s": 0.245998,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-01",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "prints 3",
+          "latency_ms": 357.357,
+          "tokens": 4,
+          "decode_s": 0.056951,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-06",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "blue",
+          "latency_ms": 313.284,
+          "tokens": 2,
+          "decode_s": 0.019809,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "pyt-04",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "5",
+          "latency_ms": 306.249,
+          "tokens": 2,
+          "decode_s": 0.01882,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-04",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Yes.",
+          "latency_ms": 319.833,
+          "tokens": 3,
+          "decode_s": 0.037485,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-02",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\n  \"city\": \"Lima\"\n}",
+          "latency_ms": 420.879,
+          "tokens": 11,
+          "decode_s": 0.185082,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "str-06",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "```json\n[\n  2,\n  4,\n  6,\n  8\n]\n```",
+          "latency_ms": 655.022,
+          "tokens": 23,
+          "decode_s": 0.40741000000000005,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-04",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "09:10",
+          "latency_ms": 362.472,
+          "tokens": 6,
+          "decode_s": 0.09340999999999999,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-05",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "prints 4",
+          "latency_ms": 291.889,
+          "tokens": 4,
+          "decode_s": 0.06626399999999999,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-04",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "[\"rain\", \"over\"]",
+          "latency_ms": 383.197,
+          "tokens": 7,
+          "decode_s": 0.119676,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-02",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "14 * 13 = 182",
+          "latency_ms": 434.895,
+          "tokens": 12,
+          "decode_s": 0.218248,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-02",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "prints 't'",
+          "latency_ms": 326.494,
+          "tokens": 5,
+          "decode_s": 0.076447,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-01",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "Tuesday",
+          "latency_ms": 591.012,
+          "tokens": 2,
+          "decode_s": 0.02532,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-03",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "180 km/h",
+          "latency_ms": 557.0,
+          "tokens": 6,
+          "decode_s": 0.110152,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "pyt-06",
+          "category": "Python",
+          "repeat": 1,
+          "answer": "prints 8",
+          "latency_ms": 395.388,
+          "tokens": 4,
+          "decode_s": 0.080451,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-05",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "{\"active\": false}",
+          "latency_ms": 488.784,
+          "tokens": 6,
+          "decode_s": 0.11506699999999999,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-05",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "30",
+          "latency_ms": 522.497,
+          "tokens": 3,
+          "decode_s": 0.063601,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "str-01",
+          "category": "Structured output",
+          "repeat": 1,
+          "answer": "```json\n[\"1\", \"5\", \"8\"]\n```",
+          "latency_ms": 3560.979,
+          "tokens": 14,
+          "decode_s": 2.914094,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "rea-02",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Chi",
+          "latency_ms": 369.27,
+          "tokens": 2,
+          "decode_s": 0.022345,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "rea-03",
+          "category": "Reasoning",
+          "repeat": 1,
+          "answer": "Today is Monday, so 10 days from now will be Friday.",
+          "latency_ms": 577.88,
+          "tokens": 16,
+          "decode_s": 0.31852600000000003,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-06",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "UNKNOWN",
+          "latency_ms": 293.055,
+          "tokens": 2,
+          "decode_s": 0.019757,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        },
+        {
+          "id": "ari-01",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "17 + 26 = 43",
+          "latency_ms": 443.513,
+          "tokens": 11,
+          "decode_s": 0.217191,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "ari-04",
+          "category": "Arithmetic",
+          "repeat": 1,
+          "answer": "72",
+          "latency_ms": 334.823,
+          "tokens": 3,
+          "decode_s": 0.037979,
+          "finish": "stop",
+          "correct": false,
+          "error": null
+        },
+        {
+          "id": "gro-03",
+          "category": "Grounding",
+          "repeat": 1,
+          "answer": "8",
+          "latency_ms": 294.799,
+          "tokens": 2,
+          "decode_s": 0.024202,
+          "finish": "stop",
+          "correct": true,
+          "error": null
+        }
+      ],
+      "summary": {
+        "count": 30,
+        "correct": 9,
+        "accuracy": 0.3,
+        "errors": 0,
+        "p50_ms": 401.717,
+        "p95_ms": 803.114,
+        "tokens_s": 34.749934018203795,
+        "categories": {
+          "Arithmetic": {
+            "correct": 0,
+            "count": 6
+          },
+          "Reasoning": {
+            "correct": 3,
+            "count": 6
+          },
+          "Python": {
+            "correct": 0,
+            "count": 6
+          },
+          "Grounding": {
+            "correct": 3,
+            "count": 6
+          },
+          "Structured output": {
+            "correct": 3,
+            "count": 6
+          }
+        }
+      },
+      "setup_ms": 1389.76,
+      "warmup_ms": 304.048
+    }
+  ],
+  "finished": "2026-12-30T10:39:50+00:00"
+}

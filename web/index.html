@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LLM Arena · Local benchmarks</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg
+            width="34"
+            height="30"
+            viewBox="0 0 34 30"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M2 26L16 3L31 26H23L16 15L10 26Z"
+              stroke="#80f3c3"
+              stroke-linejoin="round"
+              stroke-width="3"
+            /></svg
+          >LLM Arena</strong
+        ><span class="local">Local benchmarks</span
+        ><button id="new">＋ New run</button>
+      </nav>
+    </header>
+    <main>
+      <div id="alert" role="alert"></div>
+      <div class="flex">
+        <div>
+          <div id="tag"></div>
+          <h1>Model comparison</h1>
+        </div>
+        <div class="controls">
+          <select id="history" aria-label="Run history"></select
+          ><button id="csv">↓ CSV</button><button id="json">↓ JSON</button>
+        </div>
+      </div>
+      <div id="meta"></div>
+      <div id="live" hidden>
+        <progress id="progress"></progress><button id="stop">Stop run</button>
+      </div>
+      <div id="warning"></div>
+      <section>
+        <div class="flex">
+          <h2>Leaderboard</h2>
+          <label
+            >Sort by
+            <select id="sort">
+              <option value="accuracy">Accuracy</option>
+              <option value="p50_ms">Median latency</option>
+              <option value="p95_ms">P95 latency</option>
+              <option value="tokens_s">Throughput</option>
+            </select></label
+          >
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Accuracy</th>
+                <th>Correct</th>
+                <th>p50 · ms</th>
+                <th>p95 · ms</th>
+                <th>Tokens/s</th>
+                <th>Memory</th>
+                <th>Errors</th>
+              </tr>
+            </thead>
+            <tbody id="board"></tbody>
+          </table>
+        </div>
+        <details>
+          <summary>Runtime details and scoring</summary>
+          <div id="details"></div>
+        </details>
+      </section>
+      <section>
+        <div class="flex">
+          <h2>Accuracy by task</h2>
+          <small>Select a score to inspect responses</small>
+        </div>
+        <div class="scroll"><table id="matrix"></table></div>
+      </section>
+      <section id="review">
+        <div class="flex">
+          <h2>Response review <small id="count"></small></h2>
+          <div class="controls">
+            <select id="model" aria-label="Model"></select
+            ><select id="group" aria-label="Task"></select
+            ><select id="outcome" aria-label="Outcome">
+              <option value="">All outcomes</option>
+              <option>Correct</option>
+              <option>Incorrect</option>
+              <option>Error</option></select
+            ><button id="reset">Reset</button>
+          </div>
+        </div>
+        <div id="answers"></div>
+        <button id="more">Show more</button>
+      </section>
+      <footer>LLM Arena &nbsp; / &nbsp; INZAMAM428</footer>
+    </main>
+    <dialog id="dialog">
+      <form id="options">
+        <div class="flex">
+          <h2>New benchmark</h2>
+          <button type="button" id="close" aria-label="Close">✕</button>
+        </div>
+        <h3>Installed models</h3>
+        <div id="choices"></div>
+        <h3>Task groups</h3>
+        <div id="groups"></div>
+        <div class="flex">
+          <label
+            >Repeats
+            <input
+              name="repeats"
+              value="1"
+              type="number"
+              required
+              min="1"
+              max="5" /></label
+          ><label
+            >Seed
+            <input
+              name="seed"
+              value="42"
+              type="number"
+              required
+              min="0"
+              max="2147483642"
+          /></label>
+        </div>
+        <p>
+          Models run one at a time. Each receives one warmup prompt before
+          scoring.
+        </p>
+        <div id="issue" role="alert"></div>
+        <button id="start">Start benchmark</button>
+      </form>
+    </dialog>
+  </body>
+</html>
